@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Roboto';
+}
+
+.container{
+    max-width: 90%;
+}
+
+.header{
+    background-color: #F3D7B7;
+    height: 800px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul{
+    display: flex;
+    gap: 40px;
+    padding: 20px 0;
+}
+
+.nav ul li a{
+    color: #333333;
+    font-weight: 700;
+}
+
+.header h1{
+    font-size: 64px;
+    font-weight: 700;
+    width: 447px;
+}
+
+.header_text p{
+    width: 464px;
+    margin: 74px 0;
+}
+
+.header_text button{
+    background-color: #0A775F;
+    width: 193px;
+    height: 50px;
+    color: white;
+    border: none;
+    border-radius: 100px;
+}
+
+.header_content{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 130px;
+}
+
+.header_img{
+    position: relative;
+    margin-right: 54px;
+}
+
+.header_text{
+    margin: 0 50px;
+}
+
+.img1{
+    position: absolute;
+    top: -105px;
+    left: -84px;
+    animation: img 5s infinite;
+}
+
+nav img{
+    margin: 0 50px;
+}
+
+@keyframes img {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+}
+
+.card img {
+  width: 371px;
+  height: auto;
+  margin: 160px 55px;
+}
+
+.card_text {
+  margin-right: 100px;
+}
+
+.card_text h3 {
+  color: #333333;
+  font-size: 28px;
+  margin-bottom: 64px;
+  font-weight: 700;
+  font-size: 48px;
+}
+
+.card_text p {
+  font-size: 15px;
+  color: #333333;
+  line-height: 1.4;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.cards .card:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+.section{
+    background-color: #C99B67;
+    height: 510px;
+    display: flex;
+}
+
+.h2img{
+    padding: 109px 50px;
+}
+
+.h2img h2{
+    margin-bottom: 28px;
+    color: white;
+    width: 397;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.h2img p{
+    color: white;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+main{
+    position: relative
+}
+
+.r681{
+    margin: -114px 820px;
+    position: absolute;
+}
+
+.imgaimg{
+    display: flex;
+    align-items: center;
+}
+
+.imgaimg ul{
+    display: flex;
+    gap: 40px;
+    padding: 71px 226px;
+}
+
+.imgaimg ul li a{
+    color: #333333;
+    font-weight: 700;
+}
+
+footer{
+    background-color: #F3D7B7;
+    height: 160px;
+}
+
+.imgaimg img{
+    gap: 30px;
+}
